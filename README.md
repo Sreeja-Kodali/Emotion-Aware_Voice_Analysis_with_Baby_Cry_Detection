@@ -47,4 +47,3 @@ An intelligent audio-based system that analyzes voice signals to recognize emoti
 - **Data Handling:** NumPy  
 - **Frontend:** HTML 
 
----
